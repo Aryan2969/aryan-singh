@@ -1,0 +1,3 @@
+////// ye easy hai aur kuch bhi nhi hai toh usko notes hi padhe lo
+///link of notes--  
+// https://www.notion.so/Lecture-10-JS-C...
